@@ -6,13 +6,13 @@ Collection of LeetCode questions to ace the coding interview! - Created using [L
 
 | Total Solved | Easy | Medium | Hard |
 | ---: | ---: | ---: | ---: |
-| 8 | 8 | 0 | 0 |
+| 9 | 9 | 0 | 0 |
 
 ## Activity
 
 | Current Streak | Best Streak | Active Days |
 | ---: | ---: | ---: |
-| 1 days | 4 days | 8 |
+| 1 days | 4 days | 9 |
 
 | Date | Problems |
 | --- | ---: |
@@ -24,30 +24,31 @@ Collection of LeetCode questions to ace the coding interview! - Created using [L
 | 2026-11-25 | 1 |
 | 2026-11-26 | 1 |
 | 2026-11-28 | 1 |
+| 2026-12-04 | 1 |
 
 ## Top Tags
 
 | Tag | Problems | Coverage |
 | --- | ---: | ---: |
-| Array | 8 | 100% |
-| Two Pointers | 3 | 38% |
-| Binary Search | 1 | 13% |
-| Bit Manipulation | 1 | 13% |
-| Hash Table | 1 | 13% |
-| Math | 1 | 13% |
-| Sorting | 1 | 13% |
-| String | 1 | 13% |
-| Trie | 1 | 13% |
+| Array | 8 | 89% |
+| Two Pointers | 3 | 33% |
+| Math | 2 | 22% |
+| Binary Search | 1 | 11% |
+| Bit Manipulation | 1 | 11% |
+| Hash Table | 1 | 11% |
+| Sorting | 1 | 11% |
+| String | 1 | 11% |
+| Trie | 1 | 11% |
 
 ## Topics
 
 | Topic | Problems |
 | --- | ---: |
-| [Array](Topics/array/) | 8 |
+| [Array](Topics/array/) | 10 |
 | [Binary Search](Topics/binary-search/) | 1 |
 | [Bit Manipulation](Topics/bit-manipulation/) | 1 |
 | [Hash Table](Topics/hash-table/) | 1 |
-| [Math](Topics/math/) | 1 |
+| [Math](Topics/math/) | 2 |
 | [Sorting](Topics/sorting/) | 1 |
 | [String](Topics/string/) | 1 |
 | [Trie](Topics/trie/) | 1 |
