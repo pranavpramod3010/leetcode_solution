@@ -5,7 +5,7 @@
     "name": "Array",
     "tagId": "5"
   },
-  "updatedAt": "2026-12-03T17:25:25.982Z",
+  "updatedAt": "2026-12-07T16:21:14.651Z",
   "problems": [
     {
       "frontendId": "1",
@@ -204,6 +204,26 @@
           "path": "0414-third-maximum-number/0414-third-maximum-number.py",
           "sha": "742cba040e1ddf0ac2c4d81623c624b724d8bcb1",
           "lastSyncedAt": "2026-12-03T17:25:25.982Z"
+        }
+      ]
+    },
+    {
+      "frontendId": "1002",
+      "title": "Find Common Characters",
+      "slug": "find-common-characters",
+      "problemName": "1002-find-common-characters",
+      "difficulty": "Easy",
+      "leetcodeUrl": "https://leetcode.com/problems/find-common-characters/",
+      "folderPath": "1002-find-common-characters/",
+      "readmePath": "1002-find-common-characters/README.md",
+      "solutions": [
+        {
+          "language": "Python3",
+          "extension": ".py",
+          "filename": "1002-find-common-characters.py",
+          "path": "1002-find-common-characters/1002-find-common-characters.py",
+          "sha": "585881fadff90494d5d4c6294b0a673b216822e0",
+          "lastSyncedAt": "2026-12-07T16:21:14.651Z"
         }
       ]
     }
