@@ -5,7 +5,7 @@
     "name": "Hash Table",
     "tagId": "6"
   },
-  "updatedAt": "2026-11-28T11:13:08.539Z",
+  "updatedAt": "2026-12-07T16:21:14.651Z",
   "problems": [
     {
       "frontendId": "1",
@@ -24,6 +24,26 @@
           "path": "0001-two-sum/0001-two-sum.py",
           "sha": "1a0e43ee99575ad31810f3cc1e28b63c526716f3",
           "lastSyncedAt": "2026-11-28T11:13:08.539Z"
+        }
+      ]
+    },
+    {
+      "frontendId": "1002",
+      "title": "Find Common Characters",
+      "slug": "find-common-characters",
+      "problemName": "1002-find-common-characters",
+      "difficulty": "Easy",
+      "leetcodeUrl": "https://leetcode.com/problems/find-common-characters/",
+      "folderPath": "1002-find-common-characters/",
+      "readmePath": "1002-find-common-characters/README.md",
+      "solutions": [
+        {
+          "language": "Python3",
+          "extension": ".py",
+          "filename": "1002-find-common-characters.py",
+          "path": "1002-find-common-characters/1002-find-common-characters.py",
+          "sha": "585881fadff90494d5d4c6294b0a673b216822e0",
+          "lastSyncedAt": "2026-12-07T16:21:14.651Z"
         }
       ]
     }
