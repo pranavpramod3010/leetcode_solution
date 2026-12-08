@@ -5,7 +5,7 @@
     "name": "Array",
     "tagId": "5"
   },
-  "updatedAt": "2026-12-07T16:21:14.651Z",
+  "updatedAt": "2026-12-08T18:07:05.621Z",
   "problems": [
     {
       "frontendId": "1",
@@ -164,6 +164,26 @@
           "path": "0136-single-number/0136-single-number.py",
           "sha": "c5b027735c89d9eda3ab9b30ff6b88a1d211da79",
           "lastSyncedAt": "2026-11-28T11:19:11.603Z"
+        }
+      ]
+    },
+    {
+      "frontendId": "169",
+      "title": "Majority Element",
+      "slug": "majority-element",
+      "problemName": "0169-majority-element",
+      "difficulty": "Easy",
+      "leetcodeUrl": "https://leetcode.com/problems/majority-element/",
+      "folderPath": "0169-majority-element/",
+      "readmePath": "0169-majority-element/README.md",
+      "solutions": [
+        {
+          "language": "Python3",
+          "extension": ".py",
+          "filename": "0169-majority-element.py",
+          "path": "0169-majority-element/0169-majority-element.py",
+          "sha": "4519fcd701e4cda6a69be57af8e3a4b1a0570d1b",
+          "lastSyncedAt": "2026-12-08T18:07:05.621Z"
         }
       ]
     },
