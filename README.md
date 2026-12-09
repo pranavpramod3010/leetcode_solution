@@ -6,13 +6,13 @@ Collection of LeetCode questions to ace the coding interview! - Created using [L
 
 | Total Solved | Easy | Medium | Hard |
 | ---: | ---: | ---: | ---: |
-| 10 | 10 | 0 | 0 |
+| 11 | 11 | 0 | 0 |
 
 ## Activity
 
 | Current Streak | Best Streak | Active Days |
 | ---: | ---: | ---: |
-| 1 days | 4 days | 10 |
+| 2 days | 4 days | 11 |
 
 | Date | Problems |
 | --- | ---: |
@@ -26,27 +26,28 @@ Collection of LeetCode questions to ace the coding interview! - Created using [L
 | 2026-11-28 | 1 |
 | 2026-12-04 | 1 |
 | 2026-12-08 | 1 |
+| 2026-12-09 | 1 |
 
 ## Top Tags
 
 | Tag | Problems | Coverage |
 | --- | ---: | ---: |
-| Array | 9 | 90% |
-| Two Pointers | 3 | 30% |
-| Hash Table | 2 | 20% |
-| Math | 2 | 20% |
-| Sorting | 2 | 20% |
-| Binary Search | 1 | 10% |
-| Bit Manipulation | 1 | 10% |
-| Boyer–Moore Majority Vote Algorithm | 1 | 10% |
-| Counting | 1 | 10% |
-| Divide and Conquer | 1 | 10% |
+| Array | 10 | 91% |
+| Two Pointers | 4 | 36% |
+| Hash Table | 2 | 18% |
+| Math | 2 | 18% |
+| Sorting | 2 | 18% |
+| Binary Search | 1 | 9% |
+| Bit Manipulation | 1 | 9% |
+| Boyer–Moore Majority Vote Algorithm | 1 | 9% |
+| Counting | 1 | 9% |
+| Divide and Conquer | 1 | 9% |
 
 ## Topics
 
 | Topic | Problems |
 | --- | ---: |
-| [Array](Topics/array/) | 12 |
+| [Array](Topics/array/) | 13 |
 | [Binary Search](Topics/binary-search/) | 1 |
 | [Bit Manipulation](Topics/bit-manipulation/) | 1 |
 | [Boyer–Moore Majority Vote Algorithm](Topics/boyer-moore-majority-vote-algorithm/) | 1 |
@@ -57,5 +58,5 @@ Collection of LeetCode questions to ace the coding interview! - Created using [L
 | [Sorting](Topics/sorting/) | 2 |
 | [String](Topics/string/) | 1 |
 | [Trie](Topics/trie/) | 1 |
-| [Two Pointers](Topics/two-pointers/) | 3 |
+| [Two Pointers](Topics/two-pointers/) | 4 |
 <!---LeetHub Summary End-->
