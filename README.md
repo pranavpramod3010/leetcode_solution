@@ -6,13 +6,13 @@ Collection of LeetCode questions to ace the coding interview! - Created using [L
 
 | Total Solved | Easy | Medium | Hard |
 | ---: | ---: | ---: | ---: |
-| 11 | 11 | 0 | 0 |
+| 12 | 12 | 0 | 0 |
 
 ## Activity
 
 | Current Streak | Best Streak | Active Days |
 | ---: | ---: | ---: |
-| 2 days | 4 days | 11 |
+| 3 days | 4 days | 12 |
 
 | Date | Problems |
 | --- | ---: |
@@ -27,21 +27,22 @@ Collection of LeetCode questions to ace the coding interview! - Created using [L
 | 2026-12-04 | 1 |
 | 2026-12-08 | 1 |
 | 2026-12-09 | 1 |
+| 2026-12-10 | 1 |
 
 ## Top Tags
 
 | Tag | Problems | Coverage |
 | --- | ---: | ---: |
-| Array | 10 | 91% |
-| Two Pointers | 4 | 36% |
-| Hash Table | 2 | 18% |
-| Math | 2 | 18% |
-| Sorting | 2 | 18% |
-| Binary Search | 1 | 9% |
-| Bit Manipulation | 1 | 9% |
-| Boyer–Moore Majority Vote Algorithm | 1 | 9% |
-| Counting | 1 | 9% |
-| Divide and Conquer | 1 | 9% |
+| Array | 10 | 83% |
+| Two Pointers | 4 | 33% |
+| Hash Table | 2 | 17% |
+| Math | 2 | 17% |
+| Sorting | 2 | 17% |
+| String | 2 | 17% |
+| Binary Search | 1 | 8% |
+| Bit Manipulation | 1 | 8% |
+| Boyer–Moore Majority Vote Algorithm | 1 | 8% |
+| Counting | 1 | 8% |
 
 ## Topics
 
@@ -56,7 +57,7 @@ Collection of LeetCode questions to ace the coding interview! - Created using [L
 | [Hash Table](Topics/hash-table/) | 3 |
 | [Math](Topics/math/) | 2 |
 | [Sorting](Topics/sorting/) | 2 |
-| [String](Topics/string/) | 1 |
+| [String](Topics/string/) | 2 |
 | [Trie](Topics/trie/) | 1 |
 | [Two Pointers](Topics/two-pointers/) | 4 |
 <!---LeetHub Summary End-->
