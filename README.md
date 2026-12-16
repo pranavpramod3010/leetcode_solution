@@ -6,17 +6,16 @@ Collection of LeetCode questions to ace the coding interview! - Created using [L
 
 | Total Solved | Easy | Medium | Hard |
 | ---: | ---: | ---: | ---: |
-| 14 | 14 | 0 | 0 |
+| 15 | 15 | 0 | 0 |
 
 ## Activity
 
 | Current Streak | Best Streak | Active Days |
 | ---: | ---: | ---: |
-| 2 days | 4 days | 14 |
+| 3 days | 4 days | 15 |
 
 | Date | Problems |
 | --- | ---: |
-| 2026-11-17 | 1 |
 | 2026-11-18 | 1 |
 | 2026-11-19 | 1 |
 | 2026-11-23 | 1 |
@@ -30,21 +29,22 @@ Collection of LeetCode questions to ace the coding interview! - Created using [L
 | 2026-12-10 | 1 |
 | 2026-12-14 | 1 |
 | 2026-12-15 | 1 |
+| 2026-12-16 | 1 |
 
 ## Top Tags
 
 | Tag | Problems | Coverage |
 | --- | ---: | ---: |
-| Array | 12 | 86% |
-| Two Pointers | 4 | 29% |
-| Hash Table | 3 | 21% |
-| Binary Search | 2 | 14% |
-| Math | 2 | 14% |
-| Sorting | 2 | 14% |
-| String | 2 | 14% |
+| Array | 12 | 80% |
+| Two Pointers | 5 | 33% |
+| Hash Table | 3 | 20% |
+| String | 3 | 20% |
+| Binary Search | 2 | 13% |
+| Math | 2 | 13% |
+| Sorting | 2 | 13% |
 | Bit Manipulation | 1 | 7% |
 | Boyer–Moore Majority Vote Algorithm | 1 | 7% |
-| Counting | 1 | 7% |
+| Boyer–Moore String-Search Algorithm | 1 | 7% |
 
 ## Topics
 
@@ -54,13 +54,17 @@ Collection of LeetCode questions to ace the coding interview! - Created using [L
 | [Binary Search](Topics/binary-search/) | 2 |
 | [Bit Manipulation](Topics/bit-manipulation/) | 1 |
 | [Boyer–Moore Majority Vote Algorithm](Topics/boyer-moore-majority-vote-algorithm/) | 1 |
+| [Boyer–Moore String-Search Algorithm](Topics/boyer-moore-string-search-algorithm/) | 1 |
 | [Counting](Topics/counting/) | 1 |
 | [Divide and Conquer](Topics/divide-and-conquer/) | 1 |
 | [Hash Table](Topics/hash-table/) | 4 |
+| [Knuth–Morris–Pratt Algorithm](Topics/knuth-morris-pratt-algorithm/) | 1 |
 | [Math](Topics/math/) | 2 |
 | [Sliding Window](Topics/sliding-window/) | 1 |
 | [Sorting](Topics/sorting/) | 2 |
-| [String](Topics/string/) | 2 |
+| [String](Topics/string/) | 3 |
+| [String Matching](Topics/string-matching/) | 1 |
 | [Trie](Topics/trie/) | 1 |
-| [Two Pointers](Topics/two-pointers/) | 5 |
+| [Two Pointers](Topics/two-pointers/) | 6 |
+| [Z Algorithm](Topics/z-algorithm/) | 1 |
 <!---LeetHub Summary End-->
